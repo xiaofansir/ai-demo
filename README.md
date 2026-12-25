@@ -68,4 +68,4 @@ text
 说明
 .env 包含密钥和密码，已被 .gitignore 忽略，不会提交到 GitHub。
 
-实际接入 DeepSeek 时，把 BASE_URL 改为 https://api.deepseek.com，MODEL 改为 deepseek-chat 即可。
+实际接入 DeepSeek 时，把 BASE_URL 改为  https://api.deepseek.com，MODEL 改为 deepseek-chat 即可。
